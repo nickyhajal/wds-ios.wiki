@@ -5,6 +5,7 @@
 - Attendee Search
 - Attendee Profiles
 - Browse Meetups
+- Attendee Schedule
 
 ## Less Priority
 
