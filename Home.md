@@ -18,3 +18,7 @@
 - [[Real-time location of attendees (overlayed on map, even?)|location]]
 - [[Manage your profile|manage-profile]]
 
+## Resources
+
+- - [[Icons|icons]]
+
