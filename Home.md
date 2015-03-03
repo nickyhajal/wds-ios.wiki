@@ -12,9 +12,9 @@
 ## Less Priority
 
 - [[Notifications|notifications]]
-- [[Messaging between attendees|messaging]]
 - [[Map of area with points of interest|map]]
 - [[Real-time location of attendees (overlayed on map, even?)|location]]
+- [[Messaging between attendees|messaging]]
 - [[Manage your profile|manage-profile]]
 
 ## Resources
