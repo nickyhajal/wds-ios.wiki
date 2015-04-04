@@ -1,9 +1,8 @@
 ## Todo
 
 - Show attendees (turn meetuphostview into attendeelistview)
-- Render meetup from cache then call for attendees & feed
-- Fix avatars (not rounded enough)
-- Calculate ContentSize of scrollview
+
+
 
 ## Done
 
@@ -12,3 +11,6 @@
 - Backgrounds dont match between hosts and meetup content
 - Line on top of content when scrolled up
 - RSVP button
+- Calculate ContentSize of scrollview
+- Fix avatars (not rounded enough)
+- Render meetup from cache then call for attendees & feed
