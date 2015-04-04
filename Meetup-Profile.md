@@ -1,7 +1,9 @@
 ## Todo
 
-- Show attendees
+- Show attendees (turn meetuphostview into attendeelistview)
 - Render meetup from cache then call for attendees & feed
+- Fix avatars (not rounded enough)
+- Calculate ContentSize of scrollview
 
 ## Done
 
