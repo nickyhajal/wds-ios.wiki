@@ -2,12 +2,12 @@
 
 ## Priorities
 
-- [[Browse Meetups|browse-meetups]]
-- [[Meetup Profile|meetup-profile]]
-- [[Attendee Search|attendee-search]]
-- [[Attendee Profiles|attendee-profiles]]
-- [[Attendee Schedule|attendee-schedule]]
-- [[Dispatch|dispatch]]
+- [[Browse Meetups|browse-meetups]] (85%)
+- [[Meetup Profile|meetup-profile]] (90%)
+- [[Attendee Search|attendee-search]] (90%)
+- [[Attendee Profiles|attendee-profiles]] (0%)
+- [[Attendee Schedule|attendee-schedule]] (90%)
+- [[Dispatch|dispatch]] (0%)
 - [[Make sure core works offline|offline]]
 
 ## Less Priority
