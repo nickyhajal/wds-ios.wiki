@@ -8,6 +8,7 @@
 - [[Attendee Profiles|attendee-profiles]]
 - [[Attendee Schedule|attendee-schedule]]
 - [[Dispatch|dispatch]]
+- [[Make sure core works offline|offline]]
 
 ## Less Priority
 
