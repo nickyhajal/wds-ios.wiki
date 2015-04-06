@@ -5,7 +5,7 @@
 - Should say if user is a friend and allow toggling of the state
 - Faster searching by caching user_names, first_names, last_names, emails & pic urls
 - X button while searching to go back to main screen
-
+- Search icon
 
 # Done
 - After a few seconds of typing, send GET request
