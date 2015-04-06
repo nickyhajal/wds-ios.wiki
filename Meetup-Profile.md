@@ -1,7 +1,8 @@
 ## Todo
 
 - Show attendees (turn meetuphostview into attendeelistview)
-
+- Include additional RSVP button?
+- Include meetup feed
 
 
 ## Done
