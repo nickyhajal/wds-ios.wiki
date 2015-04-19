@@ -5,9 +5,9 @@
 - [[Browse Meetups|browse-meetups]] (85%)
 - [[Meetup Profile|meetup-profile]] (90%)
 - [[Attendee Search|attendee-search]] (90%)
-- [[Attendee Profiles|attendee-profiles]] (0%)
+- [[Attendee Profiles|attendee-profiles]] (90%)
 - [[Attendee Schedule|attendee-schedule]] (90%)
-- [[Dispatch|dispatch]] (0%)
+- [[Dispatch|dispatch]] (30%)
 - [[Make sure core works offline|offline]]
 
 ## Less Priority
