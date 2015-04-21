@@ -7,7 +7,7 @@
 - [[Attendee Search|attendee-search]] (90%)
 - [[Attendee Profiles|attendee-profiles]] (90%)
 - [[Attendee Schedule|attendee-schedule]] (90%)
-- [[Dispatch|dispatch]] (30%)
+- [[Dispatch|dispatch]] (50%)
 - [[Make sure core works offline|offline]]
 
 ## Less Priority
