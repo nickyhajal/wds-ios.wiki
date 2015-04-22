@@ -7,7 +7,7 @@
 - [[Attendee Search|attendee-search]] (90%)
 - [[Attendee Profiles|attendee-profiles]] (90%)
 - [[Attendee Schedule|attendee-schedule]] (90%)
-- [[Dispatch|dispatch]] (60%)
+- [[Dispatch|dispatch]] (70%)
 
 ## General Todos
 
