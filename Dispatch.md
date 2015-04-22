@@ -1,5 +1,6 @@
 ## Todo
 
+- Collapsing navigation
 - Get comments listed
 - View for individual dispatch + comments
 - View for posting
