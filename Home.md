@@ -8,7 +8,13 @@
 - [[Attendee Profiles|attendee-profiles]] (90%)
 - [[Attendee Schedule|attendee-schedule]] (90%)
 - [[Dispatch|dispatch]] (60%)
-- [[Make sure core works offline|offline]]
+
+## General Todos
+
+- Transitions between views
+- Make sure core of app works offline, never crashes due to lack of server response
+- Make sure login screen works
+
 
 ## Less Priority
 
