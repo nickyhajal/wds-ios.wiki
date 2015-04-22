@@ -1,3 +1,9 @@
+# Todo
+
+- Make it prettier
+ - Bigger day heading view
+- Make nav bar smaller (shrink on scroll?)
+
 # Implementation
 
 - Check if we have the schedule or if it's time to update
