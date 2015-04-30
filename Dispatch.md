@@ -1,7 +1,7 @@
 ## Todo
 
 - Collapsing navigation
-
+- Post to community if community selected
 
 ## Done
 - Get liking working
