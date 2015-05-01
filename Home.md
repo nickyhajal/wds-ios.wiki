@@ -2,7 +2,7 @@
 
 ## Priorities
 
-- [[Browse Meetups|browse-meetups]] (85%)
+- [[Browse Meetups|browse-meetups]] (98%)
 - [[Meetup Profile|meetup-profile]] (90%)
 - [[Attendee Search|attendee-search]] (90%)
 - [[Attendee Profiles|attendee-profiles]] (90%)
