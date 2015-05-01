@@ -1,10 +1,13 @@
 ## Todo
 
 - Collapsing navigation
-- Post to community if community selected
+- Filters load on load of Dispatch
+- Make loading work nice
+
 
 ## Done
 - Get liking working
+- Post to community if community selected
 - Button bar to allow posting, communities, filtering
 - Tap button to go to attendee profile
 - Get comments listed
